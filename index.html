@@ -1086,7 +1086,7 @@
     </div>
 
     <!-- DAY SUMMARY — shows after logging, full day view + vs last time -->
-    <div id="wt-day-summary" style="display:none;margin-bottom:40px;">
+    <div id="wt-day-summary" style="margin-bottom:40px;">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:8px;">
         <p class="section-label" style="margin:0;" id="wt-day-summary-title">TODAY'S SESSION</p>
         <div style="display:flex;gap:8px;">
@@ -1621,9 +1621,6 @@ function wtShowDaySummary(day) {
   const body  = document.getElementById('wt-day-summary-body');
   if (!panel || !body) return;
 
-  // Always show the panel
-  panel.style.display = 'block';
-
   // Update tab active state
   ['A','B','C'].forEach(d => {
     const btn = document.getElementById('wt-ds-btn-'+d.toLowerCase());
@@ -1720,8 +1717,6 @@ function wtShowDaySummary(day) {
         </table>
       </div>
     </div>`;
-
-  panel.style.display = 'block';
 }
 
 function wtQuickFill(day) {
